@@ -1,0 +1,7 @@
+.post-entry .entry-cover img[src$="/projects/silverline/courtyard.jpg"] {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    margin-inline: auto;
+}
