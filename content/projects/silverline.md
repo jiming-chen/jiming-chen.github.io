@@ -30,20 +30,20 @@ The film stocks use different parameters for sensitivity, grain, light scatterin
 
 ## Example photos
 
-These are three photographs I took on my iPhone with Silverline. The first two show the saved camera previews. The courtyard shows a developed Daybreak 200 scan.
+These are three photographs I took on my iPhone and developed with Silverline.
 
 <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); align-items:start; gap:1rem; margin:1.5rem 0;">
   <figure style="margin:0;">
-    <img src="/projects/silverline/flowers.jpg" alt="A bouquet of flowers in a vase on a dark table" width="360" height="480" loading="lazy" style="width:100%; height:auto; margin:0;">
-    <figcaption>December 14, 8:59 PM · Indoor still life (capture preview)</figcaption>
+    <img src="/projects/silverline/flowers.jpg" alt="Pink roses in a clear glass vase on a glass table against a warmly lit wall" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
+    <figcaption>December 14, 8:59 PM · Indoor still life</figcaption>
   </figure>
   <figure style="margin:0;">
-    <img src="/projects/silverline/winter.jpg" alt="An outdoor winter scene with snow, a paved path, and clouds over campus buildings" width="360" height="480" loading="lazy" style="width:100%; height:auto; margin:0;">
-    <figcaption>December 16, 4:24 PM · Winter afternoon (capture preview)</figcaption>
+    <img src="/projects/silverline/winter.jpg" alt="A snow-covered lawn and paths leading to a stone campus building beneath a pink and orange sky" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
+    <figcaption>December 16, 4:24 PM · Winter afternoon</figcaption>
   </figure>
   <figure style="margin:0;">
     <img src="/projects/silverline/courtyard.jpg" alt="A brick courtyard framed by a vivid blue sky filled with patterned white clouds" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
-    <figcaption>December 17, 1:20 PM · Sunny courtyard (Daybreak 200)</figcaption>
+    <figcaption>December 17, 1:20 PM · Sunny courtyard</figcaption>
   </figure>
 </div>
 
