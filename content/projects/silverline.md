@@ -8,8 +8,8 @@ hideMeta: true
 showtoc: false
 math: false
 cover:
-    image: "/projects/silverline/courtyard.jpg"
-    alt: "Brick buildings surrounding a courtyard under a textured blue sky"
+    image: "/projects/silverline/winter.jpg"
+    alt: "Goldwin Smith Hall under a pink and orange winter sky"
     relative: false
 ---
 
@@ -35,15 +35,15 @@ These are three photographs I took on my iPhone and developed with Silverline.
 <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); align-items:start; gap:1rem; margin:1.5rem 0;">
   <figure style="margin:0;">
     <img src="/projects/silverline/flowers.jpg" alt="Pink roses in a clear glass vase on a glass table against a warmly lit wall" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
-    <figcaption>December 14, 8:59 PM · Indoor still life</figcaption>
+    <figcaption>Roses</figcaption>
   </figure>
   <figure style="margin:0;">
-    <img src="/projects/silverline/winter.jpg" alt="A snow-covered lawn and paths leading to a stone campus building beneath a pink and orange sky" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
-    <figcaption>December 16, 4:24 PM · Winter afternoon</figcaption>
+    <img src="/projects/silverline/winter.jpg" alt="Goldwin Smith Hall beyond a snow-covered lawn beneath a pink and orange sky" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
+    <figcaption>Goldwin Smith Hall</figcaption>
   </figure>
   <figure style="margin:0;">
-    <img src="/projects/silverline/courtyard.jpg" alt="A brick courtyard framed by a vivid blue sky filled with patterned white clouds" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
-    <figcaption>December 17, 1:20 PM · Sunny courtyard</figcaption>
+    <img src="/projects/silverline/courtyard.jpg" alt="Hu Shih Hall courtyard under a vivid blue sky filled with patterned white clouds" width="960" height="1440" loading="lazy" style="width:100%; height:auto; margin:0;">
+    <figcaption>Hu Shih Hall</figcaption>
   </figure>
 </div>
 
