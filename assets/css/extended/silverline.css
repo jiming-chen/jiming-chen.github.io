@@ -1,7 +1,13 @@
+.post-entry .entry-cover:has(img[src$="/projects/silverline/courtyard.jpg"]) {
+    aspect-ratio: 2 / 1;
+    overflow: hidden;
+    border-radius: var(--radius);
+}
+
 .post-entry .entry-cover img[src$="/projects/silverline/courtyard.jpg"] {
     display: block;
     width: 100%;
-    max-width: 260px;
-    height: auto;
-    margin-inline: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
 }
